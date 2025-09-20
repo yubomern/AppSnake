@@ -1,0 +1,6 @@
+./vs 
+.vsidx
+*.log
+*.tlog
+.vvsidx
+.user
